@@ -1,0 +1,2 @@
+# Run from the root to get permissions to save changes in files:
+sudo chown -R $USER:$USER .
